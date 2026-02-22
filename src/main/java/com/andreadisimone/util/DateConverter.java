@@ -1,0 +1,22 @@
+package com.andreadisimone.util;
+
+import java.sql.Date;
+import java.sql.Timestamp;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+/**
+ * Metodi di utility per la conversione tra date. LocalDate --> java.sql.Date
+ * LocalDateTime --> java.sql.DateTime
+ */
+public class DateConverter {
+
+    public static LocalDate date2LocalDate(Date date2convert) {
+        return date2convert.toLocalDate();
+    }
+
+    public static LocalDateTime convertLocalDateTimeFromTimestamp(Timestamp ts) {
+        return ts.toLocalDateTime();
+
+    }
+}
